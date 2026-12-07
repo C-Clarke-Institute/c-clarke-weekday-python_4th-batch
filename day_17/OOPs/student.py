@@ -13,6 +13,8 @@ class Student:
     def __eq__(self, other) -> bool: #method overriding
         return self.student_id == other.student_id and self.name == other.name
 
+
+
     def get_average(self) -> float:
         if not self.grades:
             return 0.0
@@ -29,3 +31,5 @@ if std1 == std2:
     print("Both students are equal")
 else:
     print("Not equal")
+
+
